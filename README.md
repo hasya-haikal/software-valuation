@@ -1,6 +1,6 @@
 # Does the market really value software growth over profitability?
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hasya-haikal/software-valuation/blob/main/notebooks/software_valuation.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hasya-haikal/software-valuation/blob/main/software_valuation.ipynb)
 
 **A cross-sectional study of US-listed software companies, with a Datadog valuation.** Snapshot: 21 December 2026.
 
@@ -29,10 +29,9 @@ The question matters because the industry disagrees on the answer:
    - Today's price sits above the model's 50% range ($85–$187), but inside its 90% range ($51–$342) and its trading comps range ($101–$263).
    - **Reading:** a premium, not an extreme one, consistent with the market pricing growth that trailing figures don't capture.
 
-![Rule of 40 scatter](figures/fig1_rule_of_40_scatter.png)
-![Growth vs margin weight against benchmarks](figures/fig2_ratio_vs_benchmarks.png)
-![Datadog football field](figures/fig3_football_field.png)
-
+![Rule of 40 scatter](fig1_rule_of_40_scatter.png)
+![Growth vs margin weight against benchmarks](fig2_ratio_vs_benchmarks.png)
+![Datadog football field](fig3_football_field.png)
 ## Method in brief
 
 - **Sample:** every US-listed company in Yahoo Finance's "Software—Application" and "Software—Infrastructure" industries with a market cap of at least $2bn (194 companies). Exclusion rules are applied in order and logged with reasons: non-USD reporting, OTC duplicates, revenue over $50bn, missing data, gross margin under 50%, implausible growth or FCF, and a documented manual list of non-software businesses.
@@ -42,7 +41,7 @@ The question matters because the industry disagrees on the answer:
 - **Model:** OLS of log(EV/ARR) on growth and FCF margin, with HC3 robust standard errors. The growth ÷ margin ratio gets a 2,000-draw bootstrap 95% confidence interval. Robustness checks: levels instead of logs, without influential points (Cook's distance > 4/n), high-growth companies only, and SBC-adjusted FCF.
 - **Valuation:** Datadog is excluded from estimation, then valued out of sample. EV → equity (minus net debt) → per share. The football field compares the 52-week range, screened and curated trading comps, and 50% and 90% regression prediction intervals.
 
-Full definitions, every exclusion rule and the limitations are in **[docs/methodology.md](docs/methodology.md)**.
+Full definitions, every exclusion rule and the limitations are in **[methodology.md](methodology.md)**.
 
 ## Limitations
 
