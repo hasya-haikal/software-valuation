@@ -1,0 +1,8 @@
+raw_cache.pkl
+*.pkl
+tables/universe.csv
+tables/clean.csv
+universe.csv
+clean.csv
+.ipynb_checkpoints/
+__pycache__/
