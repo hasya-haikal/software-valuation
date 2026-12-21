@@ -18,11 +18,9 @@ The question matters because the industry disagrees on the answer:
 
 ## Key findings
 
-> ⟨Replace the bracketed values with the output of section 7 of the notebook.⟩
-
-1. **Growth and margin explain about a quarter of software valuations.** The Rule of 40 alone explains R² = ⟨0.24⟩ of the variation in EV / implied ARR across ⟨n⟩ companies. The rest reflects factors such as market size, AI exposure and expected growth.
-2. **On trailing data, the market weights growth and margin roughly equally.** Growth is worth ⟨1.2⟩x as much as FCF margin (95% CI ⟨x–y⟩). Without influential outliers, the ratio is ⟨1.4⟩x (95% CI ⟨0.9–2.5⟩). Equal weighting cannot be rejected (p = ⟨…⟩).
-3. **That is well below Meritech's 5.3x, and the gap is not explained by sample mix.** Restricting the sample to high-growth companies (≥15%) does not raise the ratio. The most likely explanation is that Meritech uses *forward* consensus estimates, while this study uses *trailing* figures. Markets price expected growth, and past growth is a noisy stand-in for it.
+1. **Growth and margin explain about a quarter of software valuations.** The Rule of 40 alone explains R² = 0.26 of the variation in EV / implied ARR across 104 companies. The rest reflects factors such as market size, AI exposure and expected growth.
+2. **On trailing data, growth and margin are weighted roughly equally.** Growth is worth 1.17x as much as FCF margin (95% CI 0.57–3.78); without influential outliers, 1.35x (95% CI 0.88–2.44). Equal weighting cannot be rejected (p = 0.785). The intervals still overlap the low end of Bessemer's 2–3x, so the data favour weights between about 1x and 2.5x rather than proving them exactly equal.
+3. **That is well below Meritech's 5.3x, which lies outside both main intervals.** Sample mix does not appear to explain the gap: among high-growth companies only (≥15%), the ratio does not rise, although that subsample is too small for a precise estimate. The most likely explanation is that Meritech uses *forward* consensus estimates, while this study uses *trailing* figures. Markets price expected growth, and past growth is a noisy stand-in for it.
 4. **Datadog trades at a premium to what its growth and margin justify.**
    - At **$203.43**, it trades at **14.5x** EV/ARR, against a model-fitted **8.0x**.
    - That implies **$125** a share, **38% below** the current price.
@@ -50,12 +48,6 @@ Full definitions, every exclusion rule and the limitations are in **[methodology
 - **Yahoo Finance data can contain errors.** Five companies' latest quarterly revenue was cross-checked against their results press releases: ⟨result⟩.
 - **Industry labels are loose.** Yahoo files some payments and consumer-finance companies under software. The rules and the manual list handle this, but judgement is involved.
 
-## Run it yourself
-
-Click **Open in Colab** above, then **Runtime → Run all**. The download takes about 5–8 minutes and is cached. Every research choice (sample, thresholds, comps, target company) is in the settings cell at the top. Change `TARGET` to value a different company.
-
-The repository contains no downloaded market data. Yahoo Finance's terms restrict redistribution, so the notebook fetches it fresh.
-
 ## Sources
 
 - Meritech Capital growth/FCF regression, via [Dealroom, Nov 2026](https://dealroom.co/news/172799-meritech-public-software-now-values-growth-5-3-times-more-than-cash-flow/)
@@ -64,4 +56,4 @@ The repository contains no downloaded market data. Yahoo Finance's terms restric
 
 ## How this was made
 
-The analysis was developed step by step with an AI assistant (Claude). I ran every step, checked the data and wrote the interpretation.
+The development of the analysis, particularly the code, was created using an AI tool for augmentation purposes (Claude). Data checking, interpretations, and the code were run by a human (me).
